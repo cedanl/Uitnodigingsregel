@@ -1,5 +1,7 @@
 # <img src="references/logo-uitnodigingsregel.png" alt="Logo van de Uitnodigingsregel" height="40" align="right"> Uitnodigingsregel
 
+> Onderdeel van de projectpagina [De Uitnodigingsregel](https://github.com/cedanl/uitnodigingsregel-overzicht).
+
 Python implementatie van de Uitnodigingsregel — een machine learning model dat studenten met een verhoogd uitvalrisico signaleert. Bedoeld voor data scientists en developers die het model opzetten en beheren binnen hun onderwijsinstelling.
 
 # Waarom de Uitnodigingsregel
