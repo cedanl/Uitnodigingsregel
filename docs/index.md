@@ -2,7 +2,7 @@
 
 De Uitnodigingsregel signaleert studenten met een verhoogd risico op uitval in het eerste jaar. Modellen leren van eerdere cohorten en zetten de huidige studenten op volgorde van risico. Begeleiders gebruiken die lijst om studenten uit te nodigen voor een gesprek.
 
-De methode is ontwikkeld in het promotieonderzoek van Irene Eegdeman. Deze repository bevat een Python-implementatie met een app die op je eigen computer draait.
+Deze documentatie gaat over de app: installeren, data aanleveren, draaien en resultaten lezen. De app draait op je eigen computer. De methode, het hele proces, de toolkit en de ondersteuning staan op de [projectpagina](https://github.com/cedanl/uitnodigingsregel-overzicht).
 
 ## Demo
 
@@ -12,7 +12,7 @@ De video laat in tweeënhalve minuut zien hoe de app werkt. De opname is gemaakt
 
 ## Verder lezen
 
-- [Van data tot gesprek](van-data-tot-gesprek.md): het hele proces in zeven stappen.
+- [Van data tot gesprek](van-data-tot-gesprek.md): de stappen waarin de app een rol speelt.
 - [Aan de slag](aan-de-slag.md): installeren en de app starten.
 - [Je data aanleveren](data-aanleveren.md): welke bestanden en kolommen nodig zijn.
 - [Resultaten lezen](resultaten-lezen.md): de ranglijst en het rapport over modelkwaliteit.
@@ -20,4 +20,4 @@ De video laat in tweeënhalve minuut zien hoe de app werkt. De opname is gemaakt
 
 ## Over dit project
 
-Dit project is onderdeel van [CEDA](https://github.com/cedanl). Achtergrond over de methode staat in de [README](https://github.com/cedanl/Uitnodigingsregel#readme).
+Dit project is onderdeel van [CEDA](https://github.com/cedanl). Achtergrond over de methode staat op de [projectpagina](https://github.com/cedanl/uitnodigingsregel-overzicht).

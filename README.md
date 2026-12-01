@@ -2,26 +2,9 @@
 
 > Onderdeel van de projectpagina [De Uitnodigingsregel](https://github.com/cedanl/uitnodigingsregel-overzicht).
 
-Python implementatie van de Uitnodigingsregel — een machine learning model dat studenten met een verhoogd uitvalrisico signaleert. Bedoeld voor data scientists en developers die het model opzetten en beheren binnen hun onderwijsinstelling.
+Deze app maakt een ranglijst van studenten op volgorde van hun risico op uitval in het eerste jaar. De modellen leren van eerdere cohorten van je eigen instelling en de app draait op je eigen computer.
 
-# Waarom de Uitnodigingsregel
-Onderwijsinstellingen worstelen al jaren om meer grip op uitval te krijgen. Steeds vaker wordt hierbij gebruikgemaakt van data over de studieontwikkeling van studenten.
-
-In haar promotieonderzoek introduceerde [Irene Eegdeman](https://www.linkedin.com/in/irene-eegdeman-1b0a6b25) een methode om studenten met een verhoogd risico op uitval
-vroegtijdig te signaleren. Met behulp van studiedata en machine learning-modellen is de zogenaamde 'uitnodigingsregel' ontwikkeld.
-Deze methode biedt SLB'ers en mentoren een signaleringssysteem om uitvalpreventie en -interventies effectiever in te zetten.
-
-De methodiek genereert een geordende lijst van studenten op basis van hun uitvalkans. Zie een concreet voorbeeld met synthetische data bij ROC Mondriaan.
-
-<img src="references/Afbeelding1.png" width="400">
-
-
-## Achtergrond
-Wil je meer weten over de Uitnodigingsregel? Bekijk dan [deze presentatie](https://datagedrevenonderzoekmbo.nl/wp-content/uploads/2023/09/Presentatie-MBO-Digitaal.pdf) van de MBO Digitaal-conferentie, waarin de belangrijkste resultaten, geleerde lessen en praktische tips worden gedeeld. Daarnaast geeft deze [praatplaat](https://datagedrevenonderzoekmbo.nl/wp-content/uploads/2023/09/Praatplaat-Methode-EegdemanV2-1-scaled.jpg) een visueel overzicht van de methode.
-
-Meer informatie over het voorkomen van studentenuitval door middel van verklaringen en voorspellingen is te vinden in [dit artikel](https://www.onderwijskennis.nl/kennisbank/studentenuitval-voorkomen-door-verklaren-en-voorspellen). Voor de wetenschappelijke basis achter de methode kun je het [proefschrift van Irene Eegdeman](https://research.vu.nl/en/publications/enhancing-study-success-in-dutch-vocational-education) raadplegen.
-
-Wil je de Uitnodigingsregel toepassen binnen jouw onderwijsinstelling? Houd dan rekening met een uitgebreide voorbereiding, waaronder een DPIA (Data Protection Impact Assessment) maar ook ethische toetsing en toetsing aan de AI-verordening. De Datacoalitie Datagedreven Onderzoek heeft deze methodiek zorgvuldig naar de praktijk vertaald. Lees [hier meer](https://datagedrevenonderzoekmbo.nl/themas/uitnodigingsregel/) over dit proces en bekijk de [ontwikkelde producten](https://datagedrevenonderzoekmbo.nl/themas/uitnodigingsregel/praktijkpilot-de-uitnodigingsregel/) die kunnen helpen bij een succesvolle implementatie van de Uitnodigingsregel.
+De methode, het proces van data tot gesprek, de toolkit en de ondersteuning staan op de [projectpagina](https://github.com/cedanl/uitnodigingsregel-overzicht). Deze README en de [documentatie](https://cedanl.github.io/Uitnodigingsregel/) gaan over het installeren en gebruiken van de app.
 
 ## Demo
 De video laat in tweeënhalve minuut zien hoe de app werkt: de analyse starten, de ranglijst lezen, de modelkwaliteit beoordelen en de resultaten downloaden. De opname is gemaakt met de synthetische demo-data.
