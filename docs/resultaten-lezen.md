@@ -1,6 +1,6 @@
 # Resultaten lezen
 
-De app levert twee dingen op: een ranglijst van studenten en een rapport over de kwaliteit van de modellen. Lees eerst het rapport. Dat bepaalt of je de ranglijst kunt gebruiken en van welk model.
+De app levert twee dingen op: een ranglijst van studenten en een rapport over de kwaliteit van de modellen. Lees eerst het rapport. Dat helpt bij de keuze welk model je gebruikt en hoe je de ranglijst inzet.
 
 ## De ranglijst
 
@@ -45,7 +45,9 @@ Het rapport beoordeelt elk model bij een uitnodiging van de bovenste 20% van de 
 |---|---|---|
 | 🟢 Betrouwbaar | Precisie en recall beide 40% of hoger | Bruikbaar voor gerichte uitnodigingen. |
 | 🟡 Gebruik met voorzichtigheid | Precisie en recall beide 30% of hoger | Het model geeft een matig signaal. |
-| 🔴 Niet bruikbaar | Lager | Gebruik de ranglijst niet. Het rapport noemt wat je aan de data kunt controleren. |
+| 🔴 Niet betrouwbaar | Lager | Het model geeft weinig houvast voor gerichte uitnodigingen. Het rapport noemt wat je aan de data kunt controleren. |
+
+Het stoplicht is een hulpmiddel. De instelling bepaalt zelf hoe ze de ranglijst inzet.
 
 **Het aantal uit te nodigen studenten kiezen**
 
@@ -63,4 +65,4 @@ De precisie- en recallgrafieken in het rapport laten per percentage uitgenodigde
 - Deel uitkomsten alleen met direct betrokken begeleiders.
 - Gebruik het model niet voor selectie, uitsluiting of geautomatiseerde beslissingen.
 
-Voor invoering binnen een instelling zijn een DPIA, een ethische toetsing en een toetsing aan de AI-verordening nodig. De [Datacoalitie Datagedreven Onderzoek](https://datagedrevenonderzoekmbo.nl/themas/uitnodigingsregel/) heeft hiervoor hulpmiddelen.
+Wat er bij de invoering binnen een instelling komt kijken, staat op de [projectpagina](https://github.com/cedanl/uitnodigingsregel-overzicht).
